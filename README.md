@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  <img src="profile/images/NSE Banner.png" alt="NSE – Network & Systems Engineering" width="100%">
+  <img src="profile/images/NSE Research Group Banner.png" alt="NSE – Network & Systems Engineering" width="100%">
 </p>
 
 <h3 align="center">
